@@ -27,7 +27,17 @@
       libreoffice
       vlc
       qbittorrent
-      (_86box.override { unfreeEnableRoms = true; })
+      ((_86box.override { unfreeEnableRoms = true; }).overrideAttrs (previous: {
+        # Nixpkgs 26.11 has a mismatched hash for the 86Box 6.0 ROM tag.
+        passthru = previous.passthru // {
+          roms = fetchFromGitHub {
+            owner = "86Box";
+            repo = "roms";
+            rev = "0a85d91a6c8abbbb675140b4ba8d5f12cc096a53";
+            hash = "sha256-yXo7Rjpzgdfe8p9yyw97YhDW+wkhjL3yPk0fUy8Vx6I=";
+          };
+        };
+      }))
     ];
   };
 

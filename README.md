@@ -7,7 +7,7 @@
 [![License: MIT][license-badge]](LICENSE)
 
 Personal NixOS configuration for `poremski`, a Lenovo ThinkPad X1 Carbon
-Gen 7 running KDE Plasma 6. The configuration uses Nix flakes, NixOS 26.05,
+Gen 7 running KDE Plasma 6. The configuration uses Nix flakes, NixOS 26.11,
 Home Manager, and nixos-hardware. Dependencies are pinned in `flake.lock`.
 
 ## Disclaimer
