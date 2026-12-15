@@ -9,6 +9,8 @@
     pkgs.statix
     pkgs.tmux
     pkgs.tree
+    pkgs.unzip
+    pkgs.whois
     pkgs.wireguard-tools
     pkgs.yq-go
   ];

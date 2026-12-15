@@ -27,6 +27,7 @@
       libreoffice
       vlc
       qbittorrent
+      (_86box.override { unfreeEnableRoms = true; })
     ];
   };
 
